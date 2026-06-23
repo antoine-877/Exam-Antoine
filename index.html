@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam CSS Antoine</title>
+
+    <!--Police-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Raleway:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Reset CSS -->
+    <link rel="stylesheet" href="css/reset.css" />
+
+    <!-- Style desktop -->
+    <link rel="stylesheet" media="screen " href="css/style-1024px.css" />
+
+    <!-- Style tablette -->
+    <link
+      rel="stylesheet"
+      media="screen and (max-width: 768px)"
+      href="css/style-768px.css"
+    />
+
+    <!-- Style tel -->
+    <link
+      rel="stylesheet"
+      media="screen and (max-width: 560px)"
+      href="css/style-560px.css"
+    />
+
+    <!-- Style impression -->
+    <link rel="stylesheet" media="print" href="css/impression.css" />
+  </head>
+
+  <body>
+    <header>
+      <div id="logo">
+        <a href="#">
+          <img
+            src="images/logo-Table-du-terroir.png"
+            alt="Logo de La Table du Terroir"
+          />
+        </a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Notre Carte</a></li>
+          <li><a href="#">Le Chef</a></li>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#" class="btn-reserver">Réserver</a></li>
+        </ul>
+      </nav>
+
+      <div id="hero">
+        <h1>La Cuisine du Terroir</h1>
+        <p>Des produits locaux, une cuisine maison préparée avec passion.</p>
+        <a href="#" class="btn">Découvrir notre carte</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="engagements">
+        <h2>Nos Engagements</h2>
+        <div>
+          <article class="card">
+            <i class="fa-solid fa-seedling"></i>
+
+            <h3>Produits locaux</h3>
+
+            <p>
+              Des ingrédients issus de producteurs sélectionnés pour leur
+              qualité.
+            </p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-utensils"></i>
+
+            <h3>Cuisine maison</h3>
+
+            <p>
+              Une cuisine authentique préparée avec passion et savoir-faire.
+            </p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-tree"></i>
+
+            <h3>Respect du terroir</h3>
+
+            <p>
+              Des produits de saison travaillés dans le respect de la nature.
+            </p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-user-group"></i>
+
+            <h3>Moment partagé</h3>
+
+            <p>Un lieu convivial où chaque repas devient une expérience.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="chiffres">
+        <h2>En quelques chiffres</h2>
+
+        <div class="conteneur-chiffres">
+          <div class="chiffre">
+            <i class="fa-solid fa-award"></i>
+            <p>
+              <strong>25</strong><br />
+              ans de passion
+            </p>
+          </div>
+
+          <div class="chiffre">
+            <i class="fa-solid fa-users"></i>
+            <p>
+              <strong>1500</strong><br />
+              clients satisfaits
+            </p>
+          </div>
+
+          <div class="chiffre">
+            <i class="fa-solid fa-utensils"></i>
+            <p>
+              <strong>300</strong><br />
+              recettes créées
+            </p>
+          </div>
+
+          <div class="chiffre">
+            <i class="fa-solid fa-star"></i>
+            <p>
+              <strong>15</strong><br />
+              récompenses
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="carte">
+        <h2>Notre Carte du Moment</h2>
+
+        <div class="container">
+          <article class="plat">
+            <figure>
+              <img src="images/cuisine-terroir1.jpg" alt="Tartare de bœuf" />
+            </figure>
+
+            <div>
+              <h3>Tartare de Bœuf</h3>
+
+              <p>
+                Bœuf soigneusement sélectionné, préparé minute avec des
+                condiments frais pour une recette pleine de caractère.
+              </p>
+
+              <div class="card-footer">
+                <p class="prix">18 €</p>
+                <a href="#" class="voir-lien">Voir le plat</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="plat">
+            <figure>
+              <img src="images/cuisine-terroir2.jpg" alt="Risotto aux cèpes" />
+            </figure>
+
+            <div>
+              <h3>Risotto aux cèpes</h3>
+
+              <p>
+                Un risotto crémeux aux saveurs forestières, réalisé avec des
+                cèpes sélectionnés et des produits de saison.
+              </p>
+
+              <div class="card-footer">
+                <p class="prix">25 €</p>
+                <a href="#" class="voir-lien">Voir le plat</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="plat">
+            <figure>
+              <img src="images/cuisine-terroir6.jpg" alt="Pavé de saumon" />
+            </figure>
+
+            <div>
+              <h3>Pavé de saumon</h3>
+
+              <p>
+                Un saumon tendre accompagné d'une cuisine simple et raffinée
+                mettant en valeur les produits du terroir.
+              </p>
+
+              <div class="card-footer">
+                <p class="prix">32 €</p>
+                <a href="#" class="voir-lien">Voir le plat</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="chef">
+        <article>
+          <h2>Le Chef</h2>
+
+          <p>
+            Passionné par la cuisine depuis toujours, notre chef sublime les
+            produits du terroir avec créativité et authenticité. Sa cuisine est
+            simple, généreuse et gourmande.
+          </p>
+
+          <a href="#" class="btn">Découvrir son parcours</a>
+        </article>
+
+        <figure>
+          <img src="images/cuisine-terroir5.jpg" alt="Portrait du chef" />
+        </figure>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <figure>
+            <img
+              src="images/logo-Table-du-terroir.png"
+              alt="Logo de La Table du Terroir"
+            />
+          </figure>
+
+          <p>
+            Une cuisine authentique, des produits locaux et une passion
+            transmise avec générosité.
+          </p>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+
+          <p>
+            Rue du Terroir 12<br />
+            1300 Wavre<br />
+            Belgique
+          </p>
+
+          <p>
+            Tél : +32 10 00 00 00<br />
+            E-mail : contact@latabledu-terroir.be
+          </p>
+        </div>
+
+        <div class="footer-social">
+          <h3>Suivez-nous</h3>
+
+          <nav class="social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+>

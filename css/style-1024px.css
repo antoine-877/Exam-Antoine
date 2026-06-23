@@ -1,0 +1,780 @@
+body {
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 1.3em;
+
+    line-height: 1.6;
+
+    letter-spacing: 0.02em;
+
+}
+
+
+h1,
+h2,
+h3 {
+
+    font-family: "Raleway", sans-serif;
+
+    font-weight: 700;
+
+    letter-spacing: 0.04em;
+
+}
+
+/*--header--*/
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px;
+
+    color: black;
+    width: 100%;
+
+
+    margin-bottom: 20px;
+
+    background-image: url(../images/cuisine-terroir6.jpg);
+    background-position: center;
+    background-repeat: none;
+    background-size: cover;
+
+    font-size: 1.3em;
+}
+
+/*---- Logo ----*/
+
+#logo {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+#logo a {
+
+    display: block;
+
+}
+
+
+#logo img {
+
+    width: 450px;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+
+}
+
+/*----Nav----*/
+nav {
+    margin-top: 20px;
+    width: 80%;
+
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+nav ul li {
+    justify-content: center;
+    align-self: center;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #E3735E;
+    text-shadow: 2px 2px 4px black;
+}
+
+/*Reserver*/
+
+.btn-reserver {
+    display: inline-block;
+
+    padding: 0.5em 1em;
+
+    background-color: #E3735E;
+    color: white;
+
+    border-radius: 50px;
+
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: transform 0.3s ease,
+        background-color 0.3s ease;
+
+    animation: pulse 1.8s infinite;
+}
+
+
+.btn-reserver:hover {
+    background-color: #d85f4a;
+    transform: translateY(-3px);
+    color: white;
+}
+
+
+.btn-reserver:active {
+    transform: translateY(0);
+}
+
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(227, 115, 94, 0.7);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 15px rgba(227, 115, 94, 0);
+    }
+}
+
+/*hero*/
+#hero {
+    margin-top: 20px;
+
+    padding: 20px;
+
+    width: 80%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    color: #fecc5f;
+
+    text-shadow: 2px 2px 4px black;
+}
+
+#hero a {
+    display: inline-block;
+
+    padding: 0.5em 1em;
+    margin: 15px 0px;
+
+    background-color: #E3735E;
+    color: white;
+
+    border-radius: 50px;
+
+    font-weight: 300;
+    text-decoration: none;
+}
+
+
+#hero a:hover {
+    background-color: #d85f4a;
+    transform: translateY(-3px);
+}
+
+/*----Main----*/
+
+main {
+    width: 100%;
+}
+
+/*----Engagements----*/
+
+#engagements {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+#engagements>div {
+
+    width: 80%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.card {
+
+    flex: 1;
+
+    padding: 20px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+}
+
+.card i {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+/*----Chiffres----*/
+
+#chiffres {
+    width: 100%;
+
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #e8a498;
+}
+
+
+#chiffres h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.conteneur-chiffres {
+
+    width: 80%;
+
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+
+.chiffre {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+
+    text-align: left;
+}
+
+
+.chiffre i {
+
+    width: 90px;
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 45px;
+
+
+    color: white;
+
+
+
+    animation: bounce-icon 1.2s ease-out;
+}
+
+
+.chiffre p {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    font-size: 1.5em;
+
+}
+
+
+.chiffre strong {
+    font-size: 2em;
+    color: #96A04A;
+
+    animation: count-pop 1.2s ease-out;
+}
+
+
+/* Animation icône */
+@keyframes bounce-icon {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.3) rotate(-20deg);
+    }
+
+    60% {
+        transform: scale(1.2) rotate(10deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+
+/* Animation chiffre */
+@keyframes count-pop {
+
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/*----Cartes----*/
+
+#carte {
+
+    width: 100%;
+    padding: 2em 1em;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    font-family: sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#carte h2 {
+
+    text-align: center;
+
+    font-size: 1.5em;
+    font-weight: 600;
+
+    margin-bottom: 1.5em;
+}
+
+#carte div.container {
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+
+/* Cartes individuelles */
+
+.plat {
+
+    width: 80%;
+
+    border: 1px solid #e0ddd6;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    background: #fff;
+
+    margin-bottom: 20px;
+}
+
+
+/* Image */
+
+.plat figure {
+
+    margin: 0;
+
+    aspect-ratio: 4 / 3;
+
+    background: #f2f0ea;
+
+    border-bottom: 1px solid #e0ddd6;
+}
+
+
+.plat figure img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* Corps de la carte */
+
+.plat>div {
+
+    padding: 1em;
+}
+
+
+.plat h3 {
+
+    margin: 0 0 8px;
+
+    font-size: 1em;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.05em;
+}
+
+
+.plat p {
+
+    margin: 0 0 12px;
+
+    font-size: 0.9em;
+
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* Ligne prix + lien */
+
+.card-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 15px;
+
+}
+
+
+/* Prix */
+
+.plat .prix {
+
+    margin: 0;
+
+    font-size: 1.2em;
+
+    font-weight: 700;
+
+    color: #E3735E;
+}
+
+
+/* Lien voir plat */
+
+.voir-lien {
+
+    font-size: 1.2em;
+
+    font-weight: 600;
+
+
+
+
+
+    text-decoration: none;
+
+    color: #222;
+
+}
+
+
+.voir-lien:hover {
+
+    color: #E3735E;
+
+    text-decoration: underline;
+
+}
+
+/*----Chef----*/
+
+section#chef {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    gap: 10%;
+
+
+
+    display: flex;
+    flex-direction: row;
+}
+
+#chef article {
+    justify-content: flex-start;
+    width: 45%;
+    gap: 50px;
+
+}
+
+#chef article h2 {
+    font-size: 2em;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#chef article p {
+
+    font-size: 1.3em;
+    line-height: 1.7;
+
+    text-align: left;
+
+    hyphens: none;
+
+    overflow-wrap: normal;
+
+    word-break: keep-all;
+    text-wrap: pretty;
+
+    margin-bottom: 100px;
+}
+
+#chef article a {
+    display: inline-block;
+
+    padding: 0.8em 1.5em;
+
+    background-color: #E3735E;
+    color: white;
+
+    border-radius: 50px;
+    margin: 0px 100px;
+
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: transform 0.3s ease,
+        background-color 0.3s ease;
+
+    animation: pulse 1.8s infinite;
+}
+
+
+#chef article a:hover {
+    background-color: #d85f4a;
+    transform: translateY(-3px);
+}
+
+
+#chef article a:active {
+    transform: translateY(0);
+}
+
+#chef figure {
+
+    margin: 0;
+
+    aspect-ratio: 4 / 3;
+
+    background: #f2f0ea;
+
+    width: 45%;
+}
+
+#chef figure img {
+
+    width: 100%;
+    height: 100%;
+
+    object-position: center;
+    object-fit: cover;
+
+
+    display: block;
+}
+
+/*---- Footer ----*/
+
+footer {
+
+    width: 100%;
+
+    padding: 3em 1em;
+
+    background-color: #222;
+
+    color: white;
+
+}
+
+
+.footer-content {
+
+    width: 90%;
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 40px;
+
+}
+
+
+/* Logo + accroche */
+
+.footer-brand {
+
+    width: 35%;
+
+}
+
+
+.footer-brand figure {
+
+    margin: 0 0 15px;
+
+}
+
+
+.footer-brand img {
+
+    width: 180px;
+
+    height: auto;
+
+}
+
+
+.footer-brand p {
+
+    line-height: 1.6;
+
+    color: #ddd;
+
+}
+
+
+/* Contact */
+
+.footer-contact {
+
+    width: 30%;
+
+}
+
+
+.footer-contact h3,
+.footer-social h3 {
+
+    margin-bottom: 15px;
+
+    font-size: 1.3em;
+
+    color: #E3735E;
+    text-decoration: underline;
+
+}
+
+
+.footer-contact p {
+
+    color: #ddd;
+
+    line-height: 1.7;
+
+}
+
+
+/* Social */
+
+.footer-social {
+
+    width: 25%;
+
+}
+
+
+
+
+.social {
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+
+.social a {
+
+    width: 80px;
+
+    height: 80px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+
+    border-radius: 50%;
+
+
+    background-color: #E3735E;
+
+    color: white;
+
+
+    font-size: 1.5em;
+
+    text-decoration: none;
+
+
+    transition: transform 0.3s ease,
+        background-color 0.3s ease;
+
+}
+
+
+.social a:hover {
+
+    transform: translateY(-5px);
+
+    background-color: #96A04A;
+
+}

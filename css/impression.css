@@ -1,0 +1,430 @@
+/* ==========================================================================
+   IMPRESSION A4 - LA TABLE DU TERROIR
+   ========================================================================== */
+
+
+@page {
+
+    size: A4;
+
+    margin: 15mm;
+
+}
+
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: "Montserrat", Arial, sans-serif;
+
+    font-size: 12pt;
+
+    line-height: 1.5;
+
+    color: #222;
+
+    background: white;
+
+
+    -webkit-print-color-adjust: exact;
+
+    print-color-adjust: exact;
+
+
+    widows: 3;
+
+    orphans: 3;
+
+
+    hyphens: none;
+
+    word-break: normal;
+
+}
+
+
+
+/* Evite les coupures */
+
+section,
+article,
+figure {
+
+    break-inside: avoid;
+
+    page-break-inside: avoid;
+
+}
+
+
+
+
+/* ==========================================================================
+   Eléments écran supprimés
+   ========================================================================== */
+
+
+header nav,
+.btn,
+.btn-reserver,
+.voir-lien,
+.footer-social {
+
+    display: none !important;
+
+}
+
+
+
+/* ==========================================================================
+   Typographie
+   ========================================================================== */
+
+
+h1,
+h2,
+h3 {
+
+    font-family: "Raleway", Arial, sans-serif;
+
+    color: #111;
+
+    page-break-after: avoid;
+
+}
+
+
+h1 {
+
+    font-size: 24pt;
+
+    margin-bottom: 10pt;
+
+}
+
+
+h2 {
+
+    font-size: 18pt;
+
+    margin-top: 20pt;
+
+    margin-bottom: 10pt;
+
+}
+
+
+h3 {
+
+    font-size: 14pt;
+
+}
+
+
+
+p {
+
+    margin: 0 0 10pt;
+
+    text-align: justify;
+
+}
+
+
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+
+header {
+
+    background: none !important;
+
+    padding: 0;
+
+    margin-bottom: 20pt;
+
+    color: black;
+
+}
+
+
+#logo img {
+
+    width: 180px;
+
+}
+
+
+#hero {
+
+    width: 100%;
+
+    padding: 0;
+
+    color: black;
+
+    text-shadow: none;
+
+}
+
+
+
+/* ==========================================================================
+   Engagements
+   ========================================================================== */
+
+
+#engagements>div {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+}
+
+
+.card {
+
+    width: 50%;
+
+    padding: 10pt;
+
+}
+
+
+
+.card i {
+
+    font-size: 22pt;
+
+}
+
+
+
+/* ==========================================================================
+   Chiffres
+   ========================================================================== */
+
+
+#chiffres {
+
+    background: none !important;
+
+    padding: 10pt 0;
+
+}
+
+
+.conteneur-chiffres {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.chiffre {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+.chiffre i {
+
+    font-size: 24pt;
+
+    color: #222;
+
+    animation: none;
+
+}
+
+
+.chiffre strong {
+
+    color: #222;
+
+    font-size: 18pt;
+
+}
+
+
+
+/* ==========================================================================
+   Carte restaurant
+   ========================================================================== */
+
+
+#carte div.container {
+
+    display: flex;
+
+    gap: 10pt;
+
+}
+
+
+.plat {
+
+    width: 33%;
+
+    border: 1px solid #aaa;
+
+}
+
+
+.plat figure {
+
+    height: 100px;
+
+}
+
+
+.plat img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.plat>div {
+
+    padding: 10pt;
+
+}
+
+
+.plat p {
+
+    font-size: 10pt;
+
+}
+
+
+
+/* ==========================================================================
+   Chef
+   ========================================================================== */
+
+
+#chef {
+
+    display: flex;
+
+    gap: 20pt;
+
+}
+
+
+#chef article {
+
+    width: 55%;
+
+}
+
+
+#chef figure {
+
+    width: 45%;
+
+}
+
+
+#chef img {
+
+    width: 100%;
+
+}
+
+
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+
+footer {
+
+    margin-top: 20pt;
+
+    padding-top: 15pt;
+
+    border-top: 1px solid #999;
+
+    background: white !important;
+
+    color: black;
+
+}
+
+
+.footer-content {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.footer-brand,
+.footer-contact {
+
+    width: 45%;
+
+}
+
+
+.footer-brand img {
+
+    width: 130px;
+
+}
+
+
+.footer-contact h3 {
+
+    color: #222;
+
+}
+
+
+.footer-brand p,
+.footer-contact p {
+
+    color: #222;
+
+}
+
+
+
+/* ==========================================================================
+   Suppression animations
+   ========================================================================== */
+
+
+* {
+
+    animation: none !important;
+
+    transition: none !important;
+
+}

@@ -1,0 +1,311 @@
+/*================================
+        RESPONSIVE MOBILE 768px
+================================*/
+
+@media screen and (max-width: 768px) {
+
+
+    /*---- Général ----*/
+
+    body {
+
+        font-size: 1em;
+
+    }
+
+
+
+
+
+
+    /*---- Header ----*/
+
+    header {
+
+        padding: 0px;
+
+        font-size: 1.1em;
+
+        background-position: center;
+
+        background-image: none;
+
+    }
+
+
+
+    /* Logo */
+
+    #logo img {
+
+        width: 220px;
+
+    }
+
+
+
+    /* Navigation */
+
+    nav {
+
+        width: 100%;
+
+    }
+
+
+    nav ul {
+
+        flex-direction: row;
+
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+        padding: 0;
+
+    }
+
+
+
+    /* Hero */
+
+    #hero {
+
+        width: 100%;
+
+        align-items: left;
+
+        color: white;
+        font-weight: 600;
+
+        text-align: center;
+
+        background-image: url(../images/cuisine-terroir6.jpg);
+        background-position: center;
+        background-repeat: none;
+        background-size: cover;
+
+    }
+
+
+
+    /*---- Engagements ----*/
+
+    #engagements>div {
+
+        width: 90%;
+
+        display: flex;
+
+        flex-direction: row;
+
+        flex-wrap: wrap;
+
+        gap: 0;
+
+    }
+
+
+    .card {
+
+        flex: none;
+
+        width: 50%;
+
+        box-sizing: border-box;
+
+    }
+
+}
+
+
+
+/*---- Chiffres ----*/
+
+#chiffres {
+
+    padding: 15px 0px;
+
+}
+
+
+.conteneur-chiffres {
+
+    width: 100%;
+
+    flex-direction: row;
+    gap: 0px;
+
+    align-items: center;
+
+}
+
+
+.chiffre {
+
+    width: 90%;
+    gap: 0px;
+
+}
+
+
+
+.chiffre i {
+
+    width: 70px;
+
+    min-height: 70px;
+
+    font-size: 35px;
+
+}
+
+
+
+.chiffre p {
+
+    font-size: 1.1em;
+
+}
+
+
+
+.chiffre strong {
+
+    font-size: 1.8em;
+
+}
+
+
+
+/*---- Carte ----*/
+
+
+#carte div.container {
+
+    width: 100%;
+
+    flex-direction: row;
+
+}
+
+
+.plat {
+
+    width: 100%;
+
+}
+
+
+
+.card-footer {
+
+    flex-direction: row;
+
+}
+
+
+
+/*---- Chef ----*/
+
+section#chef {
+
+    flex-direction: row;
+
+    padding: 0px;
+    gap: 10px;
+
+}
+
+
+
+#chef article {
+
+    width: 100%;
+    padding-left: 10px;
+
+}
+
+
+
+#chef article h2 {
+
+    font-size: 1.5em;
+
+}
+
+
+
+#chef article p {
+
+    font-size: 1em;
+
+    text-align: left;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+#chef figure {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+}
+
+
+
+/*---- Footer ----*/
+
+
+.footer-content {
+
+    width: 100%;
+
+    flex-direction: row;
+
+    text-align: center;
+
+    gap: 30px;
+
+}
+
+
+.footer-brand,
+.footer-contact,
+.footer-social {
+
+    width: 100%;
+
+}
+
+
+.footer-brand img {
+
+    width: 150px;
+    margin: auto;
+
+}
+
+
+.social {
+
+    justify-content: center;
+
+}
+
+
+.social a {
+
+    width: 50px;
+
+    height: 50px;
+
+    font-size: 1.1em;
+
+}
